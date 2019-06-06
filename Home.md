@@ -1,4 +1,4 @@
-Things that have been done:
+## Things that have been done:
 * Refinement using SMT solver (Z3) ref. as _Alg1-4_
 * Refinement using Interval algorithmics (sympy) ref. as _Alg5_
 * Grid sampling
@@ -6,7 +6,7 @@ Things that have been done:
 * Visualisation of Refinement (2D, overaprox. of more D (orthogonal hull)) and Sampling (2D, moreD)
 
 
-Things to be done:
+## Things to be done:
 
 * see [issues](https://github.com/xhajnal/mpm/issues)
 * ALSO SEE:
