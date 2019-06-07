@@ -4,6 +4,8 @@
 * Grid sampling
 * Using presampled space to refine (orthogonal hull + 1 sample distance)
 * Visualisation of Refinement (2D, overaprox. of more D (orthogonal hull)) and Sampling (2D, moreD)
+* Data generated for 25 points for two_param 2,3,5,10,20,40 agents, 3500 runs
+* Data generated for single for multiparam 2,3,5,10 agents, 3500 runs
 
 
 ## Things to be done:
