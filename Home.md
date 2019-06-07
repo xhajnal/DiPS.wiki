@@ -13,4 +13,4 @@
 
 * see [issues](https://github.com/xhajnal/mpm/issues)
 * ALSO SEE:
-  * [Fig 06/06/19](https://drive.google.com/open?id=1EN56JYHgoZpN8d5MjrgTbkLBt0Leras-)
+  * [Fig 06/06/19](https://drive.google.com/open?id=1EN56JYHgoZpN8d5MjrgTbkLBt0Leras-) 1 done, 2 done
