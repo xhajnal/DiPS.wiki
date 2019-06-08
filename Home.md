@@ -2,12 +2,32 @@
 * Refinement
   * using SMT solver (Z3) ref. as _Alg1-4_
   * using Interval algorithmics (sympy) ref. as _Alg5_
+  * results - see Table 1
 * Grid sampling
 * Using presampled space to refine (orthogonal hull + 1 sample distance)
 * Visualisation of Refinement (2D, overaprox. of more D (orthogonal hull)) and Sampling (2D, moreD)
 * Data generated for 25 points for two_param 2,3,5,10,20,40 agents, 3500 runs
 * Data generated for single point [0.4, 0.1, 0.2, ...] for multiparam 2,3,5,10 agents, 3500 runs
 * Performance tests for two param, alphas = [0.95] n_sampless = [100,1500,3500] depths = [12] epsilons = [10e-6] coverage_threshs = [0.95] populations = [2,3,5,10] methods = [2,3,4,5] sample_size = 1
+
+Polynomials: (BSCC/moments(up to second))
+
+|         |     |    |    |    |    | two param |    |    |    | multiparam |
+|---------|:---:|:--:|:--:|:--:|:--:|:---------:|:--:|:--:|:--:|:----------:|
+|         |  2  | 3  | 5  | 10 | 20 |    40     | 3  | 5  | 10 |     20     |
+| syn     |  ok | ok | ok | ok | ok |    ok / NullPointerException| ok | ok | ok |     ok     |
+| semisyn |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |     ??     |
+| asyn    |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |  PRISM OutOfMemoryError |
+
+Refinement
+
+|         |     |    |    |    |    | two param |    |    |    | multiparam |
+|---------|:---:|:--:|:--:|:--:|:--:|:---------:|:--:|:--:|:--:|:----------:|
+|         |  2  | 3  | 5  | 10 | 20 |    40     | 3  | 5  | 10 |     20     |
+| syn     |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |     ok     |
+| semisyn |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |     ??     |
+| asyn    |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |  PRISM OutOfMemoryError |
+
 
 
 ## Things to be done:
