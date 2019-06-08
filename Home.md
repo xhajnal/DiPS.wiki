@@ -10,23 +10,26 @@
 * Data generated for single point [0.4, 0.1, 0.2, ...] for multiparam 2,3,5,10 agents, 3500 runs
 * Performance tests for two param, alphas = [0.95] n_sampless = [100,1500,3500] depths = [12] epsilons = [10e-6] coverage_threshs = [0.95] populations = [2,3,5,10] methods = [2,3,4,5] sample_size = 1
 
-Polynomials: (BSCC/moments(up to second))
+Polynomials: (BSCC/moments(up to second))  [-: not tried yet, ??: not checked yet]
 
-|         |     |    |    |    |    | two param |    |    |    | multiparam |
-|---------|:---:|:--:|:--:|:--:|:--:|:---------:|:--:|:--:|:--:|:----------:|
-|         |  2  | 3  | 5  | 10 | 20 |    40     | 3  | 5  | 10 |     20     |
-| syn     |  ok | ok | ok | ok | ok |    ok / NullPointerException| ok | ok | ok |     ok     |
-| semisyn |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |     ??     |
-| asyn    |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |  PRISM OutOfMemoryError |
+| type       |     |    |    |    |    | two param |    |    |    | multiparam |
+|------------|:---:|:--:|:--:|:--:|:--:|:---------:|:--:|:--:|:--:|:----------:|
+| population |  2  | 3  | 5  | 10 | 20 |    40     | 3  | 5  | 10 |     20     |
+| syn  PRISM |  ok | ok | ok | ok | ok |    ok / NullPointerExc| ok | ok | ok |     ok / -     |
+| Storm      | -/ok | -/ok|-/ok | -/ok|-/ok |    -/ok    |    |    |    |            |
+| semisyn    |  ok | ok | ok | ok | ok |  ok / -  | ok | ok | ok |     ??/-     |
+| Storm      | -/ok | -/ok|-/ok | -/ok|-/ok |    -/ok    |    |    |    |            |
+| asyn       |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |  PRISM OutOfMemoryError / ?? |
+| Storm      | -/ok | -/ok|-/ok | -/ok|-/ok |    -/ok    |    |    |    |            |
 
 Refinement
 
-|         |     |    |    |    |    | two param |    |    |    | multiparam |
-|---------|:---:|:--:|:--:|:--:|:--:|:---------:|:--:|:--:|:--:|:----------:|
-|         |  2  | 3  | 5  | 10 | 20 |    40     | 3  | 5  | 10 |     20     |
-| syn     |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |     ok     |
-| semisyn |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |     ??     |
-| asyn    |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |  PRISM OutOfMemoryError |
+| type       |     |    |    |    |    | two param |    |    |    | multiparam |
+|------------|:---:|:--:|:--:|:--:|:--:|:---------:|:--:|:--:|:--:|:----------:|
+| population |  2  | 3  | 5  | 10 | 20 |    40     | 3  | 5  | 10 |     20     |
+| syn        |  ok | ok | ok | ok | ok |    ok / NullPointerExc| ok | ok | ok |     ok     |
+| semisyn    |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |     ??     |
+| asyn       |  ok | ok | ok | ok | ok |    ok     | ok | ok | ok |  PRISM OutOfMemoryError |
 
 
 
