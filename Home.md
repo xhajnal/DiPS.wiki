@@ -24,7 +24,7 @@ Polynomials: (BSCC/moments(up to second))  [-: not tried yet, ??: not checked ye
 
 Refinement
 
-|          | params    |    |    |    |    | two param |    |    |    | multiparam |
+|          | params    |    |    |    |    |  | two param   |    |    | multiparam |
 |----------|:---:|:--:|:--:|:--:|:--:|:---------:|:--:|:--:|:--:|:----------:|
 | type     | alg \ population |2  | 3  | 5  | 10 | 20 |    40     | 3  | 5  | 10 |     20     |
 | syn      | 1 |  |  |  |  |    |  |  |  |         |
