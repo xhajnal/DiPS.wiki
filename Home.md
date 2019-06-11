@@ -1,4 +1,5 @@
 ## Things that have been done:
+* Generation of models and properties (two-param, multiparam) (for not-bee case study)
 * Obtaining the polynomials (see Table 1)
   * using PRISM
   * using Storm (./storm-pars --prism)
