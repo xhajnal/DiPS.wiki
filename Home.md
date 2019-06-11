@@ -1,8 +1,11 @@
 ## Things that have been done:
+* Obtaining the polynomials (see Table 1)
+  * using PRISM
+  * using Storm (./storm-pars --prism)
 * Refinement
   * using SMT solver (Z3) ref. as _Alg1-4_
   * using Interval algorithmics (sympy) ref. as _Alg5_
-  * results - see Table 1
+  * results - see Table 2
 * Grid sampling
 * Using presampled space to refine (orthogonal hull + 1 sample distance)
 * Visualisation of Refinement (2D, overaprox. of more D (orthogonal hull)) and Sampling (2D, moreD)
