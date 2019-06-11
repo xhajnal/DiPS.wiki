@@ -20,7 +20,7 @@ Polynomials: (BSCC/moments(up to second))  [-: not tried yet, ??: not checked ye
 | semisyn PRISM     |  ok  |  ok  |  ok |  ok  |  ok  |   ok / -   | ok | ok | ok |     ??/-   |
 | semisyn Storm     |  ok  |  ok  |  ok |  ok  |  ok  |    -/ok    | ok | ok | ok |     -      |
 | asyn PRISM        |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |  PRISM OutOfMemoryError / ?? |
-| asyn Storm        |  ok  |  ok  |  ok |  ok  |  ok  |    -/ok    | -  | -  | -  |     -      |
+| asyn Storm        |  ok  |  ok  |  ok |  ok  |  ok  |    -/ok    | ok | ok | ok |     -      |
 
 Refinement
 
