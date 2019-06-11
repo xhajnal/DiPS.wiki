@@ -8,7 +8,7 @@
   * using SMT solver (Z3) ref. as _Alg1-4_
   * using Interval algorithmics (sympy) ref. as _Alg5_
   * results - see Table 2
-* Grid sampling
+* Grid sampling (with chosen #samples in each dimension)
 * Using presampled space to refine (orthogonal hull + 1 sample distance)
 * Visualisation of Refinement (2D, overaprox. of more D (orthogonal hull)) and Sampling (2D, moreD)
 * Data generated for 25 points for two_param 2,3,5,10,20,40 agents, 3500 runs
