@@ -1,8 +1,9 @@
 ## Things that have been done:
 * Generation of models and properties (two-param, multiparam) (for not-bee case study)
-* Obtaining the polynomials (see Table 1)
+* Obtaining the polynomials 
   * using PRISM
   * using Storm (./storm-pars --prism)
+  * results - see Table 1
 * Refinement
   * using SMT solver (Z3) ref. as _Alg1-4_
   * using Interval algorithmics (sympy) ref. as _Alg5_
