@@ -10,7 +10,12 @@
   * results - see Table 2
 * Grid sampling (with chosen #samples in each dimension)
 * Using presampled space to refine (orthogonal hull + 1 sample distance)
-* Visualisation of Refinement (2D, overaprox. of more D (orthogonal hull)) and Sampling (2D, moreD)
+* Visualisation of Refinement 
+   * 2D
+   * overaprox. of more D (orthogonal hull)
+* Visualisation of Sampling
+   * 2D 
+   * moreD (scatter plot of points) 
 * Data generated for 25 points for two_param 2,3,5,10,20,40 agents, 3500 runs
 * Data generated for single point [0.4, 0.1, 0.2, ...] for multiparam 2,3,5,10 agents, 3500 runs
 * Performance tests for two param, alphas = [0.95] n_sampless = [100,1500,3500] depths = [12] epsilons = [10e-6] coverage_threshs = [0.95] populations = [2,3,5,10] methods = [2,3,4,5] sample_size = 1
