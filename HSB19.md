@@ -18,15 +18,15 @@
 Polynomials: (BSCC/moments(up to second))  [-: not tried yet, ??: not checked yet]
 Performed with Freya
 
-| params            |      |      |     |      |      | two param  |    |    |    | multiparam |
-|-------------------|:----:|:----:|:---:|:----:|:----:|:----------:|:--:|:--:|:--:|:----------:|
-| type \ population |  2   |  3   |  5  |  10  |  20  |    40      | 3  | 5  | 10 |     20     |
-| syn  PRISM        |  ok  |  ok  |  ok |  ok  |  ok  | ok / NullPointerExc| ok | ok | ok |     ok / -     |
-| syn Storm         |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |     ok     |
-| semisyn PRISM     |  ok  |  ok  |  ok |  ok  |  ok  |   ok / -   | ok | ok | ok |     ??/-   |
-| semisyn Storm     |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |  ok/Killed |
-| asyn PRISM        |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |  OutOfMemoryError / ?? |
-| asyn Storm        |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |   Killed   |
+|params            |     |      |      |     |      |      | two param  |    |    |    | multiparam |
+|-------------------|:---:|:----:|:----:|:---:|:----:|:----:|:----------:|:--:|:--:|:--:|:----------:|
+|type \ population |     |  2   |  3   |  5  |  10  |  20  |    40      | 3  | 5  | 10 |     20     |
+|syn               |PRISM|  ok  |  ok  |  ok |  ok  |  ok  | ok / NullPointerExc| ok | ok | ok |     ok / -     |
+|syn               |Storm|  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |     ok     |
+|semisyn           |PRISM|  ok  |  ok  |  ok |  ok  |  ok  |   ok / -   | ok | ok | ok |     ??/-   |
+|semisyn           |Storm|  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |  ok/Killed |
+|asyn              |PRISM|  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |  OutOfMemoryError / ?? |
+|asyn              |Storm|  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |   Killed   |
 
 
 ### Methods
