@@ -1,10 +1,13 @@
 # Published in [HSB19](https://link.springer.com/chapter/10.1007%2F978-3-030-28042-0_10)
 ## Things that have been done:
 ### Models
-* Generation of models and properties (two-param, multiparam) (for not-bee case study)
+* Generation of models (two-param, multiparam) (for not-bee case study)
   * synchronous: synchronous|synchronous 
   * semisynchronous: synchronous|asynchronous 
   * asynchronous: asynchronous|asynchronous 
+### Properties
+* PCTL
+* Generator of reachability properties of respective BSCC 
 ### Data
 * Data generated for 25 points for two_param 2,3,5,10,20,40 agents, 3500 runs
 * Data generated for single point [0.4, 0.1, 0.2, ...] for multiparam 2,3,5,10 agents, 3500 runs
@@ -14,6 +17,7 @@
   * using PRISM
   * using Storm (./storm-pars --prism)
   * results - see Table 1
+* facotrisation of functions using TBA
 
 Polynomials: (BSCC/moments(up to second))  [-: not tried yet, ??: not checked yet]
 Performed with Freya
