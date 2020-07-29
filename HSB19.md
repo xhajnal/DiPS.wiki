@@ -1,12 +1,35 @@
 # Published in [HSB19](https://link.springer.com/chapter/10.1007%2F978-3-030-28042-0_10)
 ## Things that have been done:
+### Models
 * Generation of models and properties (two-param, multiparam) (for not-bee case study)
+  * synchronous: synchronous|synchronous 
+  * semisynchronous: synchronous|asynchronous 
+  * asynchronous: asynchronous|asynchronous 
+### Data
 * Data generated for 25 points for two_param 2,3,5,10,20,40 agents, 3500 runs
 * Data generated for single point [0.4, 0.1, 0.2, ...] for multiparam 2,3,5,10 agents, 3500 runs
+
+### Rational Functions
 * Obtaining the polynomials (symbolic model checking)
   * using PRISM
   * using Storm (./storm-pars --prism)
   * results - see Table 1
+
+Polynomials: (BSCC/moments(up to second))  [-: not tried yet, ??: not checked yet]
+Performed with Freya
+
+| params            |      |      |     |      |      | two param  |    |    |    | multiparam |
+|-------------------|:----:|:----:|:---:|:----:|:----:|:----------:|:--:|:--:|:--:|:----------:|
+| type \ population |  2   |  3   |  5  |  10  |  20  |    40      | 3  | 5  | 10 |     20     |
+| syn  PRISM        |  ok  |  ok  |  ok |  ok  |  ok  | ok / NullPointerExc| ok | ok | ok |     ok / -     |
+| syn Storm         |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |     ok     |
+| semisyn PRISM     |  ok  |  ok  |  ok |  ok  |  ok  |   ok / -   | ok | ok | ok |     ??/-   |
+| semisyn Storm     |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |  ok/Killed |
+| asyn PRISM        |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |  OutOfMemoryError / ?? |
+| asyn Storm        |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |   Killed   |
+
+
+### Methods
 * Space Refinement (Space Partioning)
   * using SMT solver (Z3) ref. as _Alg1-4_
   * using Interval algorithmics (sympy) ref. as _Alg5_
@@ -21,18 +44,6 @@
 * Using presampled space to refine (orthogonal hull + 1 sample distance)
 * Performance tests for two param, alphas = [0.95] n_sampless = [100,1500,3500] depths = [12] epsilons = [10e-6] coverage_threshs = [0.95] populations = [2,3,5,10] methods = [2,3,4,5] sample_size = 1
 
-Polynomials: (BSCC/moments(up to second))  [-: not tried yet, ??: not checked yet]
-Performed with Freya
-
-| params            |      |      |     |      |      | two param  |    |    |    | multiparam |
-|-------------------|:----:|:----:|:---:|:----:|:----:|:----------:|:--:|:--:|:--:|:----------:|
-| type \ population |  2   |  3   |  5  |  10  |  20  |    40      | 3  | 5  | 10 |     20     |
-| syn  PRISM        |  ok  |  ok  |  ok |  ok  |  ok  | ok / NullPointerExc| ok | ok | ok |     ok / -     |
-| syn Storm         |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |     ok     |
-| semisyn PRISM     |  ok  |  ok  |  ok |  ok  |  ok  |   ok / -   | ok | ok | ok |     ??/-   |
-| semisyn Storm     |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |  ok/Killed |
-| asyn PRISM        |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |  OutOfMemoryError / ?? |
-| asyn Storm        |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |   Killed   |
 
 Refinement (Performed with Freya)
 
