@@ -1,3 +1,4 @@
+# Published in [HSB19](https://link.springer.com/chapter/10.1007%2F978-3-030-28042-0_10)
 ## Things that have been done:
 * Generation of models and properties (two-param, multiparam) (for not-bee case study)
 * Data generated for 25 points for two_param 2,3,5,10,20,40 agents, 3500 runs
