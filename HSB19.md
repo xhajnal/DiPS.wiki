@@ -17,7 +17,7 @@
   * using PRISM
   * using Storm (./storm-pars --prism)
   * results - see Table 1
-* facotrisation of functions using TBA
+* factorisation of functions using TBA
 
 Polynomials: (BSCC/moments(up to second))  [-: not tried yet, ??: not checked yet]
 Performed with Freya
