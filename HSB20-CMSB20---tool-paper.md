@@ -21,6 +21,6 @@
   - line-scatter plot for multidim 
 
 ### Tool *NEW*
-- Gui *NEW*
+- Gui 
 - config
  
