@@ -22,6 +22,7 @@
 * Performance tests for two param, alphas = [0.95] n_sampless = [100,1500,3500] depths = [12] epsilons = [10e-6] coverage_threshs = [0.95] populations = [2,3,5,10] methods = [2,3,4,5] sample_size = 1
 
 Polynomials: (BSCC/moments(up to second))  [-: not tried yet, ??: not checked yet]
+Performed with Freya
 
 | params            |      |      |     |      |      | two param  |    |    |    | multiparam |
 |-------------------|:----:|:----:|:---:|:----:|:----:|:----------:|:--:|:--:|:--:|:----------:|
@@ -33,7 +34,7 @@ Polynomials: (BSCC/moments(up to second))  [-: not tried yet, ??: not checked ye
 | asyn PRISM        |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |  OutOfMemoryError / ?? |
 | asyn Storm        |  ok  |  ok  |  ok |  ok  |  ok  |     ok     | ok | ok | ok |   Killed   |
 
-Refinement
+Refinement (Performed with Freya)
 
 |        |                  |      params      |   |   |   |    |    | two param |   |   | multiparam |
 |--------|------------------|:----------------:|:-:|:-:|:-:|:--:|:--:|:---------:|:-:|:-:|:----------:|
