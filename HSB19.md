@@ -2,18 +2,18 @@
 * Generation of models and properties (two-param, multiparam) (for not-bee case study)
 * Data generated for 25 points for two_param 2,3,5,10,20,40 agents, 3500 runs
 * Data generated for single point [0.4, 0.1, 0.2, ...] for multiparam 2,3,5,10 agents, 3500 runs
-* Obtaining the polynomials 
+* Obtaining the polynomials (symbolic model checking)
   * using PRISM
   * using Storm (./storm-pars --prism)
   * results - see Table 1
-* Refinement
+* Space Refinement (Space Partioning)
   * using SMT solver (Z3) ref. as _Alg1-4_
   * using Interval algorithmics (sympy) ref. as _Alg5_
   * results - see Table 2
 * Visualisation of Refinement 
    * 2D
    * overaprox. of more D (orthogonal hull)
-* Grid sampling (with chosen #samples in each dimension)
+* Space sampling - Grid (with chosen #samples in each dimension)
 * Visualisation of Sampling
    * 2D 
    * moreD (scatter plot of points) 
