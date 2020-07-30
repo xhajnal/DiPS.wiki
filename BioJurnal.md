@@ -33,11 +33,26 @@
   - [ ] moments
 
 ### Analysis
+* Default model 
+   * regression - 2,5,10 bees -TBD check settings @Tanja @Morgane
+   * regression, NON DECREASING - 2,5,10 bees  @Tanja @Morgane
+   * Sampling - 2,5 bees -TBD check settings @Tanja @Morgane
+   * refinement - 2 bees -TBD check settings @Tanja @Morgane
+   * MH - 2,5,10 bees -TBD check settings @Tanja @Morgane
+   * MH, NON DECREASING- 2,5,10 bees -TBD check settings  @Tanja @Morgane
+* Linear Model
+   * regression - 2,5,10 bees -TBD check settings  @Tanja @Morgane
+   * Sampling - 2,5,10 bees -TBD check settings @Tanja @Morgane
+   * refinement - 2,5,10 bees -TBD check settings @Tanja @Morgane
+   * MH - 2,5,10 bees -TBD check settings @Tanja @Morgane
+- [ ] Sigmoidal model - TBD discuss model  @Tanja @Morgane
+
 * show results as line scatter plot:
    * single point of regression
    * sat point of sampling
    * sampling of safe space
    * a point from the most yellow bin by accepted not burned points of MH  
+* sampling of white space of new models added 
 
 ### Tool
 * Implement non-decreasing constraints on parameters
