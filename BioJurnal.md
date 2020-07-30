@@ -1,4 +1,4 @@
-## Done
+## Done (marked with *) or Started (marked with[ ])
 
 ### Models
 * New models with parametrisation = (r0, r1, .... , rn-1)
@@ -48,7 +48,7 @@
    * regression - 5,10 bees -TBD check settings  @Tanja @Morgane
    * refinement - 5,10 bees -TBD check settings @Tanja @Morgane
    * MH - 5,10 bees -TBD check settings @Tanja @Morgane
-- [ ] Linear Momemnts - Find confidence intervals for higher moments
+- [ ] Linear Momemts - Find confidence intervals for higher moments
 - [ ] Sigmoidal model - TBD discuss model  @Tanja @Morgane
 
 
@@ -65,7 +65,7 @@
 
 
 
-## To be Done
+## To be Done - Blocking issues
 * Discuss Sigmoidal model - see #18   UNTIL May (started before on 14th June)
 * Discuss Analysis settings - see #18  UNTIL May (started on 20th November)
 * Discuss Metropolis-Hastings code - see #18  UNTIL JUNE (started on 16th June) 
@@ -75,3 +75,5 @@
 * finish the analysis @ 2 weeks/month after discussion finished 
 * do the analysis for the aggressive bees (different data) @Morgane  @ 2weeks after analysis finished
 * write the paper @ 1-2 months after analysis finished
+
+## Future work
