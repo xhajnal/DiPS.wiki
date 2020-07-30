@@ -48,7 +48,9 @@
    * regression - 5,10 bees -TBD check settings  @Tanja @Morgane
    * refinement - 5,10 bees -TBD check settings @Tanja @Morgane
    * MH - 5,10 bees -TBD check settings @Tanja @Morgane
+- [ ] Linear Momemnts - Find confidence intervals for higher moments
 - [ ] Sigmoidal model - TBD discuss model  @Tanja @Morgane
+
 
 * show results as line scatter plot:
    * single point of regression
