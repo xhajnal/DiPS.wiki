@@ -54,7 +54,7 @@
 - [ ] Sigmoidal model - TBD discuss model  @Tanja @Morgane
 
 * scaling according to the method, setting, and pop.size
- - [ ] as soon as the analysis is done
+  - [ ] as soon as the analysis is done
 
 * show results as line scatter plot:
    * single point of regression
