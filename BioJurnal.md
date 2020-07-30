@@ -42,9 +42,12 @@
    * MH, NON DECREASING- 2,5,10 bees -TBD check settings  @Tanja @Morgane
 * Linear Model
    * regression - 2,5,10 bees -TBD check settings  @Tanja @Morgane
-   * Sampling - 2,5,10 bees -TBD check settings @Tanja @Morgane
    * refinement - 2,5,10 bees -TBD check settings @Tanja @Morgane
    * MH - 2,5,10 bees -TBD check settings @Tanja @Morgane
+* Linear Model 4 baskets
+   * regression - 5,10 bees -TBD check settings  @Tanja @Morgane
+   * refinement - 5,10 bees -TBD check settings @Tanja @Morgane
+   * MH - 5,10 bees -TBD check settings @Tanja @Morgane
 - [ ] Sigmoidal model - TBD discuss model  @Tanja @Morgane
 
 * show results as line scatter plot:
