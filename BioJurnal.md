@@ -33,11 +33,11 @@
   - [ ] moments
 
 ### Analysis
-* show results as line scatter plot
+* show results as line scatter plot:
    * single point of regression
    * sat point of sampling
    * sampling of safe space
-   * accepted not burned points of MH)  
+   * a point from the most yellow bin by accepted not burned points of MH  
 
 ### Tool
 * Implement non-decreasing constraints on parameters
