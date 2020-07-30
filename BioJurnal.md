@@ -20,4 +20,11 @@
   
 
 ## To be Done
-* Discuss Analysis settings 
+* Discuss Sigmoidal model - see #18   UNTIL May (started before on 14th June)
+* Discuss Analysis settings - see #18  UNTIL May (started on 20th November)
+* Discuss Metropolis-Hastings code - see #18  UNTIL JUNE (started on 16th June) 
+* Discuss data encoding - see #18 UNTIL JULY (started before 20th May)
+* Discuss confidence level and interval computation - see #18 UNTIL 15th August (started on 16th June)
+
+* finish the analysis @ 2 weeks/month after discussion finished 
+* write the paper @ 1-2 months after analysis finished
