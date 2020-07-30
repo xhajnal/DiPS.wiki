@@ -17,7 +17,19 @@
    * draw generic single agent for two bees
   * define population abstraction
   * define synchronous parallel composition of generic single agents
-  
+
+* Implement non-decreasing constraints on parameters
+ * regression, MH
+
+* Model selection 
+  * create hypotheses
+    - [x] linear model
+    - [ ] sigmoidal model
+
+* Data encoding
+  - [x] default - multinomial (counting all outcomes)
+  - [ ] bins
+  - [ ] moments
 
 ## To be Done
 * Discuss Sigmoidal model - see #18   UNTIL May (started before on 14th June)
@@ -27,4 +39,5 @@
 * Discuss confidence level and interval computation - see #18 UNTIL 15th August (started on 16th June)
 
 * finish the analysis @ 2 weeks/month after discussion finished 
+* do the analysis for the aggressive bees (different data) @Morgane  @ 2weeks after analysis finished
 * write the paper @ 1-2 months after analysis finished
