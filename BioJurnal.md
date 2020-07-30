@@ -32,6 +32,12 @@
   - [ ] bins
   - [ ] moments
 
+### Analysis
+* show results as line scatter plot
+   * single point of regression
+   * sat point of sampling
+   * sampling of safe space
+   * accepted not burned points of MH)  
 
 ### Tool
 * Implement non-decreasing constraints on parameters
