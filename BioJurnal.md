@@ -65,7 +65,7 @@
 
 
 
-## To be Done - Blocking issues
+## To be Done / Blocking issues
 * Discuss Sigmoidal model - see #18   UNTIL May (started before on 14th June)
 * Discuss Analysis settings - see #18  UNTIL May (started on 20th November)
 * Discuss Metropolis-Hastings code - see #18  UNTIL JUNE (started on 16th June) 
