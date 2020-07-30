@@ -6,9 +6,6 @@
   * semisynchronous: synchronous|asynchronous - design, generator
   * asynchronous: asynchronous|asynchronous - design
 
-* Obtain reachability properties using recursive function 
-  * synchronous
-
 * Models by composition [synchronous]
 
    we adapted Sokolova SCCS composition with PMDPs: see github mcss_papers/Tatjana_draft
@@ -18,18 +15,29 @@
   * define population abstraction
   * define synchronous parallel composition of generic single agents
 
-* Implement non-decreasing constraints on parameters
- * regression, MH
 
 * Model selection 
   * create hypotheses
     - [x] linear model
     - [ ] sigmoidal model
 
+
+### Properties
+* Obtain reachability properties using recursive function 
+  * synchronous
+
+### Data
 * Data encoding
   - [x] default - multinomial (counting all outcomes)
   - [ ] bins
   - [ ] moments
+
+
+### Tool
+* Implement non-decreasing constraints on parameters
+ * regression, MH
+
+
 
 ## To be Done
 * Discuss Sigmoidal model - see #18   UNTIL May (started before on 14th June)
