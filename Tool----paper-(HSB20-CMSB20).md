@@ -10,6 +10,9 @@
   - Code optimisations
   - progress bar
 
+- Qunatitative space sampling *NEW*
+  - sum of L1 distances from dissatisfying constraints in each point (grid sampling)
+
 - Regression *NEW*
   - single point optimisation using scipy, L2 distance
 
