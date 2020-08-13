@@ -11,6 +11,7 @@
   - progress bar
 
 - Qunatitative space sampling *NEW*
+  - so far only implementation
   - sum of L1 distances from dissatisfying constraints in each point (grid sampling)
 
 - Regression *NEW*
