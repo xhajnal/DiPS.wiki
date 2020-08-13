@@ -34,4 +34,5 @@
 - MH and Optimisation results added for the models from HSB19
 
 ## To be done
+- Tool part of [this](https://github.com/xhajnal/DiPS/issues/18)
 - review [here](https://github.com/xhajnal/DiPS/issues/79)
