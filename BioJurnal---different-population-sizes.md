@@ -6,25 +6,17 @@
   * semisynchronous: synchronous|asynchronous - design, generator
   * asynchronous: asynchronous|asynchronous - design
 
-* Models by composition [synchronous]
-
-   we adapted Sokolova SCCS composition with PMDPs: see github mcss_papers/Tatjana_draft
-  * define generic single agent
-  * draw general generic single agent
-   * draw generic single agent for two bees
-  * define population abstraction
-  * define synchronous parallel composition of generic single agents
-
-
 * Model selection 
   * create hypotheses
     - [x] linear model
-    - [ ] sigmoidal model
+    - [ ] sigmoidal model - under construction
 
 
 ### Properties
-* Obtain reachability properties using recursive function 
-  * synchronous
+  - [x] reachability of respective BSCC
+
+### Rational functions
+  - [x] synchronous 2,5,10,15,20
 
 ### Data
 * Data encoding
