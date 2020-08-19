@@ -12,4 +12,5 @@
 
 
 ### To Do:
-- [ ]  write backbone/draft @matej
+- [x] write backbone/draft @matej
+- [ ] various issues written in the draft
