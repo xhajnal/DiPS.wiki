@@ -1,3 +1,6 @@
+# This wiki may be outdated, updated info on progress [here](https://github.com/xhajnal/DiPS/issues/18)
+
+
 ## Done (marked with * or [x]) or Started (marked with[ ])
 
 ### Models
