@@ -10,7 +10,9 @@
   - Compare the results of optimisation and MH among default and submodels
 - Application for 10 bees
 
+### Done
+check [the second project](https://github.com/xhajnal/DiPS/wiki/BioJurnal---different-population-sizes)
 
 ### To Do:
 - [x] write backbone/draft @matej
-- [ ] various issues written in the draft shared with the [second project](https://github.com/xhajnal/DiPS/wiki/BioJurnal---different-population-sizes)
+- [ ] various issues written in the draft shared with [the second project](https://github.com/xhajnal/DiPS/wiki/BioJurnal---different-population-sizes)
