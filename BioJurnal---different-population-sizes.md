@@ -21,8 +21,16 @@
 ### Data
 * Data encoding
   - [x] default - multinomial (counting all outcomes)
-  - [ ] bins
-  - [ ] moments
+  - [x] bins
+     - [x] obtain data in the form of 4 bins
+     - [x] obtain rat. function in the form of 4 bins
+     - [x] create intervals 
+  - [ ] moments - Find confidence intervals for higher moments @Tanja (not in Baron book)
+     - [x] find out how many moments do we need
+        - [x] equal to the number of params
+     - [ ] obtain data moments - easy
+     - [ ] obtain rat. functions moments - easy
+     - [ ] create intervals  - CI?
 
 ### Analysis
 * Sampling of white space of new models 
@@ -42,7 +50,7 @@
    * regression - 5,10 bees -TBD check settings  @Tanja @Morgane
    * refinement - 5,10 bees -TBD check settings @Tanja @Morgane
    * MH - 5,10 bees -TBD check settings @Tanja @Morgane
-- [ ] Linear Momemts - Find confidence intervals for higher moments @Tanja
+- [ ] Linear Momemts
 - [ ] Sigmoidal model - TBD discuss model  @Tanja @Morgane
 
 * scaling according to the method, setting, and pop.size
