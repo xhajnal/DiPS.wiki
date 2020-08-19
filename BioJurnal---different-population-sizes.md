@@ -11,7 +11,7 @@
 * Model selection 
   * create hypotheses
     - [x] linear model
-    - [ ] sigmoidal model - under construction
+    - [ ] sigmoidal model - discuss model  @Tanja @Morgane @David
 
 
 ### Properties
@@ -53,7 +53,7 @@
    * refinement - 5,10 bees -TBD check settings @Tanja @Morgane
    * MH - 5,10 bees -TBD check settings @Tanja @Morgane
 - [ ] Linear Moments
-- [ ] Sigmoidal model - TBD discuss model  @Tanja @Morgane
+- [ ] Sigmoidal model
 
 * scaling according to the method, setting, and pop.size
   - [ ] as soon as the analysis is done
