@@ -1,3 +1,5 @@
+# This wiki may be outdated, updated info on progress [here](https://github.com/xhajnal/DiPS/issues/18)
+
 ### Main idea:
 - Explain the model 
   - tell the story - how to extract individual behaviour from the behaviour of collective
