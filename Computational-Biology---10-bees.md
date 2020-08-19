@@ -13,4 +13,4 @@
 
 ### To Do:
 - [x] write backbone/draft @matej
-- [ ] various issues written in the draft
+- [ ] various issues written in the draft shared with the [second project](https://github.com/xhajnal/DiPS/wiki/BioJurnal---different-population-sizes)
