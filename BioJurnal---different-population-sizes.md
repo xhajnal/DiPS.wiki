@@ -3,10 +3,6 @@
 ### Models
 * New models with parametrisation = (r0, r1, .... , rn-1)
   - [x] synchronous: synchronous|synchronous - design, generator
-  - [x] semisynchronous: synchronous|asynchronous - design, generator
-  - [ ] asynchronous: asynchronous|asynchronous
-     - [x] design
-     - [ ] generator - NOT NOW
 
 * Model selection 
   * create hypotheses
