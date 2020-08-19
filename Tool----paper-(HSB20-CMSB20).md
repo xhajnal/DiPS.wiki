@@ -1,5 +1,7 @@
 # Accepted in HSB20 but not published, Rejected in CMSB20
 
+# This wiki may be outdated, updated info on progress [here](https://github.com/xhajnal/DiPS/issues/18)
+
 ## Things that have been done:
 ### Models, Properties, Rational functions, Data
 * Same as in HSB19
