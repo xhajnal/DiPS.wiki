@@ -14,7 +14,7 @@
   - [x] reachability of respective BSCC
 
 ### Rational functions
-  - [x] synchronous 2,5,10,15,20
+  - [x] synchronous, population: 2,5,10,15,20
 
 ### Data
 * Data encoding
