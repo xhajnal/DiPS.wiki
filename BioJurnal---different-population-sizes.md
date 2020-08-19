@@ -67,7 +67,7 @@
 
 ### Tool
 * Implement non-decreasing constraints on parameters
-  * regression, MH
+  - [x] regression, MH
 
 
 
