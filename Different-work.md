@@ -1,3 +1,5 @@
+# This wiki may be outdated, updated info on progress [here](https://github.com/xhajnal/DiPS/issues/18)
+
 ### Models
 * Models by composition [synchronous]
 
