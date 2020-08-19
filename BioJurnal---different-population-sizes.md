@@ -1,10 +1,12 @@
-## Done (marked with *) or Started (marked with[ ])
+## Done (marked with * or [x]) or Started (marked with[ ])
 
 ### Models
 * New models with parametrisation = (r0, r1, .... , rn-1)
-  * synchronous: synchronous|synchronous - design, generator
-  * semisynchronous: synchronous|asynchronous - design, generator
-  * asynchronous: asynchronous|asynchronous - design
+  - [x] synchronous: synchronous|synchronous - design, generator
+  - [x] semisynchronous: synchronous|asynchronous - design, generator
+  - [ ] asynchronous: asynchronous|asynchronous
+     - [x] design
+     - [ ] generator - NOT NOW
 
 * Model selection 
   * create hypotheses
