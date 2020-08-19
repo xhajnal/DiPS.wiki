@@ -52,7 +52,7 @@
    * regression - 5,10 bees -TBD check settings  @Tanja @Morgane
    * refinement - 5,10 bees -TBD check settings @Tanja @Morgane
    * MH - 5,10 bees -TBD check settings @Tanja @Morgane
-- [ ] Linear Momemts
+- [ ] Linear Moments
 - [ ] Sigmoidal model - TBD discuss model  @Tanja @Morgane
 
 * scaling according to the method, setting, and pop.size
