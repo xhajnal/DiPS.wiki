@@ -7,7 +7,8 @@ aspects:
       * (Data representation) We plan different ways of encoding data into a temporal logic formula: currently, we encode each bin the histogram as a proportion variable, which makes it impractical as the population size increases. We plan to consider using a fixed
 number of bins or a fixed number of first moments, regardless of the population size. These changes are expected to improve parameter inference as well as model selection, especially when data is noisy and/or scarce.
   
-    We plan to publish the results of this analysis as a journal paper.
+    We plan to publish the results of this analysis as a journal paper. -- see more [here](https://github.com/xhajnal/DiPS/wiki/Computational-Biology---10-bees) and [here](https://github.com/xhajnal/DiPS/wiki/BioJurnal---different-population-sizes)
+
 
 * DiPS Tool: Improvements
 
