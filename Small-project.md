@@ -13,7 +13,8 @@ number of bins or a fixed number of first moments, regardless of the population 
 
 1. Graphical user interface - To improve the usability of the tool, we would like to conduct user-
 testing focusing on design, layout, readability, and also to query possible new features, potentially suggested by biologists.
-  - 
+   - [ ] user testing see -- #18
+
 2. Performance/optimisation - To improve the applicability, this time aiming for scalability, we plan to optimise previously implemented parts. Parallelisation of the methods can bring an important efficiency improvement.
    - [x] coupling constraints from the intervals, 
    - [x] non-decreasing walk for Metropolis-Hasting optimised
@@ -24,4 +25,5 @@ values - see bee_optimise branch https://github.com/xhajnal/DiPS/tree/bee_optimi
    - [x] non-decreasing param for regression and Metropolis-Hastings
 
 4. New features - We would like to explore features to make model selection easier. This can be achieved by introducing several measures over the parameter space, such as robustness or satisfaction degree.
+    - [x] metadata visualisation for Metropolis-Hastings
     - [x] quantitative sampling
