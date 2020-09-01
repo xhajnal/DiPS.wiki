@@ -39,3 +39,8 @@
 ## To be done
 - Tool part of [this](https://github.com/xhajnal/DiPS/issues/18)
 - review [here](https://github.com/xhajnal/DiPS/issues/79)
+
+## To submit
+- TACAS
+- or Bioinformatics
+
