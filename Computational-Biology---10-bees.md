@@ -21,3 +21,9 @@ check [the second project](https://github.com/xhajnal/DiPS/wiki/BioJurnal---diff
 
 ### Future work
 - [the second project](https://github.com/xhajnal/DiPS/wiki/BioJurnal---different-population-sizes)
+
+
+
+
+Supplementary material 
+- demonstrate that with the linear or sigmoidal model one can see various distribution which can not be drawn from simple distributions
